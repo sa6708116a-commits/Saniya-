@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirecting...</title>
+    <script type="text/javascript">
+        window.onload = function() {
+            // Check karte hain ke user mobile par hai ya nahi
+            var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+            if (isMobile) {
+                // Agar mobile hai toh aapka landing page khulega
+                window.location.href = "https://smart-lark-t0sv3x.mystrikingly.com/";
+            } else {
+                // Agar laptop/PC hai toh Facebook news feed khulegi
+                window.location.href = "https://www.facebook.com/";
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Loading... Please wait.</p>
+</body>
+</html>
